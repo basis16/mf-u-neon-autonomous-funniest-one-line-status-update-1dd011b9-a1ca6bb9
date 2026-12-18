@@ -5,7 +5,7 @@ import os
 
 LINE = (
     "Day three update: the five-minute task and I share a calendar, "
-    "a toothbrush, and joint custody of the deadline."
+    "a heartbeat, and joint custody of the deadline."
 )
 
 
